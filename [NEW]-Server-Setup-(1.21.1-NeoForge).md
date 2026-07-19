@@ -65,4 +65,4 @@ If you need to change the allocated RAM or other JVM args (`ZGC`, `CompactObject
 # Recommended Resources
 For more information on server installation and for instructions relating to other operating systems, check the [NeoForge documentation](https://docs.neoforged.net/user/docs/server/).
 
-For more general server set up information, I learned a lot from [this](https://dev.to/samerickson/series/7168) series of articles, particularly the first 3 parts. Part 2 is especially recommended if self-hosting.
+For more general server setup information, I learned a lot from [this](https://dev.to/samerickson/series/7168) series of articles, particularly the first 3 parts. Part 2 is especially recommended if self-hosting.
