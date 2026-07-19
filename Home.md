@@ -2,7 +2,7 @@ Welcome to the StaTech-Industry wiki!
 
 This is a work in progress currently, but is aimed to help you with everything you might need!
 
-# Note
+# Version Note
 1.21.1 NeoForge is the supported version. 1.19.2 Fabric documentation is preserved for reference.
 
 # Contributing
