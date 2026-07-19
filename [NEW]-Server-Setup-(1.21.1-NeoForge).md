@@ -1,13 +1,12 @@
 # Prerequisites
-* [Java 17](https://www.oracle.com/java/technologies/downloads/#java17)
+* [Java 21](https://www.oracle.com/java/technologies/downloads/#java21)
 * StaTech Industry Server Files. 
-    * Find the latest pack release [here](https://www.curseforge.com/minecraft/modpacks/statech-industry/files)
+    * Find the latest pack release [here](https://www.curseforge.com/minecraft/modpacks/statech-industry-2/files)
     * Scroll down on the file details and find the Server Files download
-* [Fabric Server](https://fabricmc.net/use/server/) 
-    * Click MC 1.19.2 
-    * Fabric version 0.16.10
-    * Installer version 1.1.1
-    * Then click `Exectuable Server (.jar)` 
+* [NeoForge](https://neoforged.net/) 
+    * Click MC 1.21.1 
+    * NeoForge version 21.1.241
+    * Then click `Click Here to Download Installer` 
 
 # Windows
 1. Create a new folder, name it whatever you want (StaTech Industry maybe)
