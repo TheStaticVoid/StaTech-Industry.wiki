@@ -9,10 +9,6 @@
     * Installer version 0.11.2 
     * Then click `Exectuable Server (.jar)` 
 
-# Get a Free Server
-
-If you're technically adept, you can take a shot at using Oracle's free VMs to host the server. You can follow the steps in [this guide](https://blogs.oracle.com/developers/post/how-to-set-up-and-run-a-really-powerful-free-minecraft-server-in-the-cloud) to setup your server. There's some changes to setting up the server, but the Linux section assumes you have everything setup and are using an SSH client to access your VM.
-
 # Windows
 1. Create a new folder, name it whatever you want (StaTech Industry maybe)
 2. Extract the contents of the StaTech Industry Server Files .zip into the folder you just created
