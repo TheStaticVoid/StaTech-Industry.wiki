@@ -1,5 +1,5 @@
 # Prerequisites
-* [Java 21](https://www.oracle.com/java/technologies/downloads/#java21)
+* [Java 21](https://www.oracle.com/java/technologies/downloads/) OR [Java 25](https://www.oracle.com/java/technologies/downloads/) (see [Additional Launch Options](https://github.com/TheStaticVoid/StaTech-Industry/wiki/%5BNEW%5D-Installation-(1.21.1-NeoForge)#additional-launch-options))
 * StaTech Industry Server Files. 
     * Find the latest pack release [here](https://www.curseforge.com/minecraft/modpacks/statech-industry-2/files)
     * Scroll down on the file details and find the Server Files download
