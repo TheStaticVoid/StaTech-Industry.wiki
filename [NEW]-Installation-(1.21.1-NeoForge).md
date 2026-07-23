@@ -27,6 +27,6 @@ This is my preferred method of installing modpacks, but not everyone likes it. Y
 7. Once it's done downloading, click "Edit" on the right to check all your settings and make sure you're ready to go.
 
 # Additional Launch Options
-If you're having trouble running the pack, you can try adding some extra launch options to your game. I recommend taking a look at [this repository](https://github.com/MeowIce/meowice-flags). These arguments can usually be added in your launcher's settings.
+Java 25 should be compatible with the pack (at least as far as I have tested), so using `ZGC` and `CompactObjectHeaders` is possible. However, you need to toggle the `Skip Java compatibility checks` option in your launcher. Also, if using ZGC, allocate the maximum and minimum memory allocations to the same value. ZGC is not very good at dynamically resizing the heap.
 
-Note: Java 25 should be compatible with the pack (at least as far as I have tested), so using `ZGC` and `CompactObjectHeaders` is possible. However, I'd stick with Java 21 unless you know what you're doing.
+If you're having trouble running the pack, you can try adding some extra launch options to your game. I recommend taking a look at [this repository](https://github.com/MeowIce/meowice-flags). These arguments can usually be added in your launcher's settings.
