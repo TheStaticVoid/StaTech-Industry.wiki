@@ -5,7 +5,7 @@ There are several ways to download and install the mod, and the sections below d
 The following are required to run the modpack, regardless of launcher choice
 1. [StaTech Industry 2.0 instance](https://www.curseforge.com/minecraft/modpacks/statech-industry-2)
     * Download the latest version
-2. [Java 21](https://www.oracle.com/java/technologies/downloads/)
+2. [Java 21](https://www.oracle.com/java/technologies/downloads/) OR [Java 25](https://www.oracle.com/java/technologies/downloads/) (see [Additional Launch Options](https://github.com/TheStaticVoid/StaTech-Industry/wiki/%5BNEW%5D-Installation-(1.21.1-NeoForge)#additional-launch-options))
 3. Minimum allocated RAM: 6GB, recommended RAM: 8GB. 
     * Just because you have 32 GB doesn't mean you should go allocating anything above 8GB, as this can cause severe impact on how the Java garbage collector operates. 
     * If you only have 8GB of RAM you may have issues playing this pack. You do not leave much overhead for your OS if you're allocating at least 6GB, which can cause issues and potential crashes. (Windows is a hungry beast and can use around 4-6GB of RAM while idling).
