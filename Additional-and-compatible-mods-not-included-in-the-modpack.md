@@ -3,7 +3,6 @@ The modpack tries to stay as lightweight as possible, in trying to achieve maxim
 * [Tectonic](https://www.curseforge.com/minecraft/mc-mods/tectonic) (Server-side)
 * [Distant Horizons](https://www.curseforge.com/minecraft/mc-mods/distant-horizons)
 * [Polytone](https://www.curseforge.com/minecraft/mc-mods/polytone)
-* [Smooth Skies](https://www.curseforge.com/minecraft/mc-mods/smooth-skies)
 
 If you have any suggestions for this list, feel free to open an issue, pull request or suggest it in the discord server!
 
