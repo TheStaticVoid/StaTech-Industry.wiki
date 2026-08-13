@@ -3,10 +3,6 @@
 * StaTech Industry Server Files. 
     * Find the latest pack release [here](https://www.curseforge.com/minecraft/modpacks/statech-industry-2/files)
     * Scroll down on the file details and find the Server Files download
-* [NeoForge](https://neoforged.net/) 
-    * Click MC 1.21.1 
-    * NeoForge version 21.1.241
-    * Then click `Click Here to Download Installer` 
 
 # Linux
 1. Create a new directory to store your files. 
@@ -29,18 +25,6 @@
 
 ```
     cd statech-server
-```
-
-5. Download the NeoForge server jar. Use the exact command as below to avoid getting the wrong version:
-
-```
-    wget https://maven.neoforged.net/releases/net/neoforged/neoforge/21.1.241/neoforge-21.1.241-installer.jar
-```
-
-6. Run the installer:
-
-```
-    java -jar /path/to/neoforge-installer.jar --installServer
 ```
 
 7. Start the server. It will shut down shortly:
