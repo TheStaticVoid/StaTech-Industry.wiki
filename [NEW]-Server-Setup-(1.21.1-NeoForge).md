@@ -30,7 +30,7 @@
 7. Start the server. It will shut down shortly:
 
 ```
-    ./run.sh
+    ./start_server.sh
 ```
 
 7. Open the `eula.txt` file and change:
@@ -40,7 +40,7 @@
 8. Start the server again:
 
 ```
-    ./run.sh
+    ./start_server.sh
 ```
 
 
