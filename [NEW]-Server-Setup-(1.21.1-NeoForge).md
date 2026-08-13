@@ -44,7 +44,7 @@
 ```
 
 
-If you need to change the allocated RAM or other JVM args (`ZGC`, `CompactObjectHeaders`, etc.), you can use a text editor of your choice and tweak the values in the `user_jvm_args.txt` file.
+If you need to change the allocated RAM or other JVM args (`ZGC`, `CompactObjectHeaders`, etc.), you can use a text editor of your choice and tweak the values in the `user_jvm_args.txt` file or in the `start_server.sh` file.
 
 # Recommended Resources
 For more information on server installation and for instructions relating to other operating systems, check the [NeoForge documentation](https://docs.neoforged.net/user/docs/server/).
